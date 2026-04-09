@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="assets/logotipo1.png">
+  <title>Projetos - MD Soluções de TI</title>
+  <meta name="description" content="Conheça nossos projetos realizados">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations-3d.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+       <img src="assets/logotipo1.png" alt="MD Soluções de TI" style="height: 40px;">
+      </a>
+      
+      <nav class="nav-desktop">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        
+        <button class="btn-mobile-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="servicos.html">Serviços</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      
+    </ul>
+  </div>
+  
+  <!-- Hero Section -->
+  <section class="hero" style="padding: 8rem 0 4rem; background: linear-gradient(180deg, rgba(7, 106, 219, 0.623) 0%, rgb(2, 27, 56) 100%), url('assets/16.jpg') no-repeat center center; background-size: cover;">
+    <div class="container">
+      <h1 class="fade-in">
+        Nossos <span class="highlight">Projetos</span>
+      </h1>
+      <p class="fade-in" style="text-align: center; ">
+        Conheça alguns dos projetos que realizamos para nossos clientes.
+      </p>
+    </div>
+  </section>
+  
+  <!-- Projects Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 3rem;" class="fade-in">
+        <button class="btn btn-primary" onclick="filterProjects('all')">Todos</button>
+        <button class="btn btn-secondary" onclick="filterProjects('web')">Web</button>
+        <button class="btn btn-secondary" onclick="filterProjects('cloud')">Cloud</button>
+        <button class="btn btn-secondary" onclick="filterProjects('security')">Segurança</button>
+        <button class="btn btn-secondary" onclick="filterProjects('consulting')">Consultoria</button>
+      </div>
+      
+      <!-- Projects Grid -->
+      <div class="features-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <div class="card fade-in" data-category="web">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="shopping-cart" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">E-commerce Premium</h3>
+          <p class="card-description">Plataforma de e-commerce completa com integração de pagamentos e logística.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">React</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Node.js</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">PostgreSQL</span>
+          </div>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="card fade-in" data-category="cloud">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="cloud" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">Migração AWS</h3>
+          <p class="card-description">Migração completa de infraestrutura on-premise para AWS com zero downtime.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">AWS</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Docker</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Terraform</span>
+          </div>
+        </div>
+        
+        <!-- Project 3 -->
+        <div class="card fade-in" data-category="security">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="shield" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">Auditoria de Segurança</h3>
+          <p class="card-description">Auditoria completa de segurança para instituição financeira.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Pentest</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">LGPD</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">ISO 27001</span>
+          </div>
+        </div>
+        
+        <!-- Project 4 -->
+        <div class="card fade-in" data-category="web">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="smartphone" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">App de Delivery</h3>
+          <p class="card-description">Aplicativo de delivery com rastreamento em tempo real e pagamentos integrados.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">React Native</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Firebase</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Stripe</span>
+          </div>
+        </div>
+        
+        <!-- Project 5 -->
+        <div class="card fade-in" data-category="consulting">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="bar-chart-3" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">Transformação Digital</h3>
+          <p class="card-description">Consultoria completa para transformação digital de empresa de varejo.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Strategy</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Process</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Training</span>
+          </div>
+        </div>
+        
+        <!-- Project 6 -->
+        <div class="card fade-in" data-category="cloud">
+          <div style="background: var(--accent); height: 180px; border-radius: calc(var(--radius) - 4px); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center;">
+            <i data-lucide="database" style="width: 48px; height: 48px; color: var(--primary);"></i>
+          </div>
+          <h3 class="card-title">Data Lake Enterprise</h3>
+          <p class="card-description">Implementação de data lake para análise de big data em tempo real.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Spark</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Hadoop</span>
+            <span style="padding: 0.25rem 0.75rem; background: var(--secondary); border-radius: 9999px; font-size: 0.75rem; color: var(--primary);">Kafka</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Stats Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="stats fade-in">
+        <div class="stat-item">
+          <h3>150+</h3>
+          <p>Projetos Concluídos</p>
+        </div>
+        <div class="stat-item">
+          <h3>50+</h3>
+          <p>Clientes Satisfeitos</p>
+        </div>
+        <div class="stat-item">
+          <h3>8+</h3>
+          <p>Anos de Experiência</p>
+        </div>
+        <div class="stat-item">
+          <h3>99%</h3>
+          <p>Taxa de Satisfação</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta fade-in" style="padding: 8rem 0 4rem; background: linear-gradient(180deg, rgba(7, 106, 219, 0.623) 0%, rgb(2, 27, 56) 100%), url('assets/11.jpg') no-repeat center center; background-size: cover;" >
+        <h2>Tem um Projeto em Mente?</h2>
+        <p>Entre em contato e vamos transformar sua ideia em realidade.</p>
+        <a href="contato.html" class="btn btn-primary btn-lg">
+          <i data-lucide="message-circle"></i>
+          Fale Conosco
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i data-lucide="code-2"></i>
+            <span>MD Soluções de TI</span>
+          </a>
+          <p>Transformando tecnologia em resultados desde 2016.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a >Desenvolvimento Web</a></li>
+            <li><a >Cloud Computing</a></li>
+            <li><a >Segurança Digital</a></li>
+            <li><a>Consultoria TI</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <ul>
+            <li>geral@madoitlda.co.ao</li>
+            <li>+244 912 500 733</li>
+            <li>+244 925 003 447</li>
+            <li>+244 949 177 389</li>
+            <li>Bairro Benfica KM 14 Estrada KS, Casa Nº345, Luanda-Angola</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 TechConsult. Todos os direitos reservados.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Scripts -->
+  <script src="js/performance.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    lucide.createIcons();
+    
+    // Filter projects function
+    function filterProjects(category) {
+      const projects = document.querySelectorAll('#projects-grid .card');
+      const buttons = document.querySelectorAll('[onclick^="filterProjects"]');
+      
+      // Update button styles
+      buttons.forEach(btn => {
+        btn.classList.remove('btn-primary');
+        btn.classList.add('btn-secondary');
+      });
+      event.target.classList.remove('btn-secondary');
+      event.target.classList.add('btn-primary');
+      
+      // Filter projects
+      projects.forEach(project => {
+        if (category === 'all' || project.dataset.category === category) {
+          project.style.display = 'block';
+        } else {
+          project.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

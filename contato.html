@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="assets/logotipo1.png">
+  <title>Contacto - MD Soluções de TI</title>
+  <meta name="description" content="Entre em contato com a TechConsult">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations-3d.css">
+</head>
+<body>
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/logotipo1.png" alt="MD Soluções de TI" style="height: 40px;">
+      </a>
+      
+      <nav class="nav-desktop">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contacto</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        
+        <button class="btn-mobile-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="servicos.html">Serviços</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      
+    </ul>
+  </div>
+  
+  <!-- Hero Section -->
+  <section class="hero" class="hero" style="padding: 8rem 0 4rem; background: linear-gradient(180deg, rgba(7, 106, 219, 0.623) 0%, rgb(2, 27, 56) 100%), url('assets/15.jpg') no-repeat center center; background-size: cover;">
+    <div class="container">
+      <h1 class="fade-in">
+        Entre em <span class="highlight">Contacto</span>
+      </h1>
+      <p class="fade-in" style="text-align: center;">
+        Estamos prontos para ajudar sua empresa a alcançar o próximo nível.
+      </p>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info fade-in">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div class="contact-item-content">
+              <h4>Endereço</h4>
+              <p>Bairro Benfica KM 14 Estrada KS, Casa Nº345, Luanda-Angola</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div class="contact-item-content">
+              <h4>E-mail</h4>
+              <p>geral@madoitlda.co.ao</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="phone"></i>
+            </div>
+            <div class="contact-item-content">
+              <h4>Telefone</h4>
+              <p>+244 912 500 733</p>
+              <p>+244 925 003 447</p>
+              <p>+244 949 177 389</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            
+            
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="clock"></i>
+            </div>
+            <div class="contact-item-content">
+              <h4>Horário</h4>
+              <p>Segunda a Sexta, 9h às 18h</p>
+            </div>
+          </div>
+          
+          <!-- Map -->
+          <div style="border-radius: var(--radius); overflow: hidden; margin-top: 1rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
+            <iframe
+              src="https://maps.google.com/maps?q=Bairro%20Benfica%20KM%2014%20Estrada%20KS%20Casa%20Nº345%20Luanda%20Angola&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form-card fade-in">
+          <h3 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem;">Envie uma Mensagem</h3>
+          <p style="color: var(--foreground-muted); margin-bottom: 1.5rem;">Preencha o formulário abaixo e entraremos em contato.</p>
+          
+          <form id="contact-form">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label class="form-label" for="name">Nome *</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Seu nome" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="email">E-mail *</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="seu@email.com" required>
+              </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label class="form-label" for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(11) 99999-9999">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="company">Empresa</label>
+                <input type="text" id="company" name="company" class="form-input" placeholder="Nome da empresa">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="subject">Assunto *</label>
+              <select id="subject" name="subject" class="form-input" required>
+                <option value="">Selecione um assunto</option>
+                <option value="orcamento">Solicitar Orçamento</option>
+                <option value="suporte">Suporte Técnico</option>
+                <option value="parceria">Parceria</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="message">Mensagem *</label>
+              <textarea id="message" name="message" class="form-input" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+              <i data-lucide="send"></i>
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Perguntas Frequentes</h2>
+        <p>Respostas para as dúvidas mais comuns</p>
+      </div>
+      
+      <div class="faq-list">
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            Como funciona o processo de contratação?
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Nosso processo é simples: você entra em contato, agendamos uma reunião para entender suas necessidades, apresentamos uma proposta personalizada e, após aprovação, iniciamos o projeto com acompanhamento contínuo.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            Quais formas de pagamento são aceitas?
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Aceitamos transferência bancária, PIX, cartão de crédito e boleto. Para projetos maiores, oferecemos condições especiais de parcelamento.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            Vocês oferecem suporte após a entrega?
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Todos os nossos projetos incluem um período de suporte gratuito. Após esse período, oferecemos planos de manutenção e suporte contínuo.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            Qual o prazo médio de entrega?
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>O prazo varia de acordo com a complexidade do projeto. Projetos simples podem ser entregues em 2-4 semanas, enquanto projetos mais complexos podem levar de 2-6 meses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i data-lucide="code-2"></i>
+            <span>MD Soluções de TI</span>
+          </a>
+          <p>Transformando tecnologia em resultados desde 2016.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a >Desenvolvimento Web</a></li>
+            <li><a >Cloud Computing</a></li>
+            <li><a >Segurança Digital</a></li>
+            <li><a >Consultoria TI</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <ul>
+            <li>geral@madoitlda.co.ao</li>
+            <li>+244 912 500 733</li>
+            <li>+244 925 003 447</li>
+            <li>+244 949 177 389</li>
+            <li>Bairro Benfica KM 14 Estrada KS, Casa Nº345, Luanda-Angola</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 TechConsult. Todos os direitos reservados.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Scripts -->
+  <script src="js/performance.js"></script>
+  <script src="js/main.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

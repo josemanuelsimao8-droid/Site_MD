@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="assets/logotipo1.png">
+  <title>Quem Somos - MD Soluções de TI</title>
+  <meta name="description" content="Conheça a história e os princípios da MD Soluções de TI.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations-3d.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="assets/logotipo1.png" alt="MD Soluções de TI" style="height: 40px;">
+      </a>
+      <nav class="nav-desktop">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contacto</a></li>
+          <li><a href="quem-somos.html" class="active">Quem Somos</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost hidden md:inline-flex">Entrar</a>
+        <a href="cadastro.html" class="btn btn-primary hidden md:inline-flex">Criar Conta</a>
+        <button class="btn-mobile-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section submenu-page" style="padding-top: 10rem;">
+    <div class="container">
+      <section class="submenu-hero">
+        <div class="submenu-hero-left">
+          <span class="badge">Quem Somos</span>
+          <h1>A empresa líder em soluções de TI & seu parceiro para inovações</h1>
+          <p>MD Mado Soluções IT Lda é uma empresa de consultoria e assessoria tecnológica, que conta com equipe técnica focada nas tendências tecnológicas e boas práticas de aplicação, orientada ao seu negócio.</p>
+
+          <div class="submenu-hero-buttons">
+            <a href="contato.html" class="btn btn-primary btn-lg btn-glow">Solicitar Cotação</a>
+            <a href="servicos.html" class="btn btn-secondary btn-lg">Ver Ofertas</a>
+          </div>
+
+          <div class="submenu-hero-badges">
+            <div class="badge-info"><span>★ 4.9</span> Avaliações</div>
+            <div class="badge-info"><span>+2.3K</span> Usuários</div>
+            <div class="badge-info"><span>150+</span> Projetos</div>
+          </div>
+        </div>
+
+        <div class="submenu-hero-right">
+          <img src="assets/3.jpg" alt="Consultor de TI" class="hero-person" />
+        </div>
+      </section>
+
+      <section class="resource-grid">
+        <article class="resource-card">
+          <div class="resource-icon"><i data-lucide="star"></i></div>
+          <h4>Liderança em soluções de TI</h4>
+          <p>Posicionados como líderes no mercado de tecnologia, entregando soluções inovadoras e transformadoras.</p>
+          <a href="servicos.html" class="link-more">Saiba mais</a>
+        </article>
+        <article class="resource-card">
+          <div class="resource-icon"><i data-lucide="handshake"></i></div>
+          <h4>Parceria para inovação</h4>
+          <p>Estabelecemos parcerias duradouras com nossos clientes, focando em inovação contínua e crescimento mútuo.</p>
+          <a href="servicos.html" class="link-more">Saiba mais</a>
+        </article>
+        <article class="resource-card">
+          <div class="resource-icon"><i data-lucide="trending-up"></i></div>
+          <h4>Transformação empresarial com soluções inovadoras</h4>
+          <p>Impulsionamos a transformação digital das organizações através de soluções tecnológicas modernas e estratégicas.</p>
+          <a href="servicos.html" class="link-more">Saiba mais</a>
+        </article>
+      </section>
+
+      <section class="steps-section">
+        <h3>Nosso processo em 3 etapas</h3>
+        <ul>
+          <li><i data-lucide="clipboard-list"></i><span>01</span><p>Diagnóstico do ambiente e definição de prioridades.</p></li>
+          <li><i data-lucide="wrench"></i><span>02</span><p>Projeto técnico, implantação e treinamento.</p></li>
+          <li><i data-lucide="shield-check"></i><span>03</span><p>Suporte contínuo, monitoramento e otimização.</p></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/performance.js"></script>
+  <script src="js/main.js"></script>
+  
+  <script>
+    // Garantir que os ícones Lucide sejam renderizados
+    document.addEventListener('DOMContentLoaded', function() {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>

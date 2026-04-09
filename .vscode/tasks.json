@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Analisar Performance do Site",
+			"type": "shell",
+			"command": "echo 'Analisando estrutura do site...'",
+			"group": "build"
+		}
+	]
+}
